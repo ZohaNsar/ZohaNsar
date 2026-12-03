@@ -3,7 +3,7 @@
 <br><br>
 <a href="https://orcid.org/0009-0000-8351-4776"><img src="./assets/orcid-badge.svg" alt="ORCID" height="26"></a>&nbsp;
 <a href="https://scholar.google.com/citations?user=PrlnODUAAAAJ"><img src="./assets/scholar-badge.svg" alt="Google Scholar" height="26"></a>&nbsp;
-<img src="./assets/email-badge.svg" alt="Email" height="26">
+<a><img src="./assets/email-badge.svg" alt="Email" height="26"></a>
 </div>
 
 ## About me
